@@ -52,3 +52,7 @@ on property:sys.usb.config=adb && property:sys.usb.configfs=1
 on property:sys.usb.config=sideload && property:sys.usb.configfs=1
     setprop sys.usb.controller a600000.dwc3
     write /sys/bus/platform/devices/a600000.ssusb/mode peripheral
+
+on property:ro.adb.secure.recovery=0
+    setprop sys.usb.config adb
+
