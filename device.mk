@@ -118,7 +118,11 @@ PRODUCT_PACKAGES += \
     init.wlan.qcom.rc \
     init.wlan.target.rc \
     init.recovery.qcom.rc \
-    ueventd.qcom.rc
+    init.recovery.unknown.rc \
+    init.recovery.parrot.rc \
+    ueventd.qcom.rc \
+    ueventd.unknown.rc \
+    ueventd.parrot.rc
 
 PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/rootdir/etc/fstab.qcom:$(TARGET_COPY_OUT_VENDOR_RAMDISK)/first_stage_ramdisk/fstab.qcom
