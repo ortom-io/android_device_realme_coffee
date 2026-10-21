@@ -37,5 +37,8 @@ PRODUCT_SYSTEM_DEFAULT_PROPERTIES += \
     ro.adb.secure=0 \
     ro.adb.secure.recovery=0
 
+PRODUCT_VENDOR_PROPERTIES += \
+    persist.vendor.usb.config=adb
+
 
 
