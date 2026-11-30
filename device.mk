@@ -75,7 +75,9 @@ PRODUCT_ENABLE_UFFD_GC := true
 # Overlays
 PRODUCT_ENFORCE_RRO_TARGETS := *
 PRODUCT_PACKAGES += \
-    FrameworksResOssi
+    FrameworksResOssi \
+    SystemUIResOssi
+
 
 # Partitions
 PRODUCT_USE_DYNAMIC_PARTITIONS := true
@@ -141,6 +143,7 @@ PRODUCT_COPY_FILES += \
     frameworks/native/data/etc/android.hardware.camera.front.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.hardware.camera.front.xml \
     frameworks/native/data/etc/android.hardware.camera.full.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.hardware.camera.full.xml \
     frameworks/native/data/etc/android.hardware.camera.raw.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.hardware.camera.raw.xml \
+    frameworks/native/data/etc/android.hardware.fingerprint.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.hardware.fingerprint.xml \
     frameworks/native/data/etc/android.hardware.keystore.app_attest_key.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.hardware.keystore.app_attest_key.xml \
     frameworks/native/data/etc/android.hardware.location.gps.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.hardware.location.gps.xml \
     frameworks/native/data/etc/android.hardware.opengles.aep.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.hardware.opengles.aep.xml \
@@ -210,6 +213,10 @@ PRODUCT_PACKAGES += \
     vendor_firmware_mnt_mountpoint \
     rfs_msm_mpss_olog_symlink \
     rfs_mdm_mpss_olog_symlink
+
+# Fingerprint
+PRODUCT_PACKAGES += \
+    libshims_aidl_fingerprint_v1.oplus
 
 # Compatibility shims
 PRODUCT_PACKAGES += \

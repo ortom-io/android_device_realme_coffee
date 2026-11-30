@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     Copyright (C) 2026 The LineageOS Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <!-- Enable framework dimming for optical UDFPS so the entire screen does not flash bright -->
+    <bool name="config_udfpsFrameworkDimming">true</bool>
+</resources>

@@ -26,4 +26,11 @@
     <!-- The type of the light sensor to be used by the display framework for things like
          auto-brightness. Sensortek STK32600 Wise Light Sensor on Parrot is qti.sensor.wise_light. -->
     <string name="config_displayLightSensorType" translatable="false">qti.sensor.wise_light</string>
+
+    <!-- UDFPS optical coordinates: X=540, Y=2189, Radius=85 -->
+    <integer-array name="config_udfps_sensor_props" translatable="false">
+        <item>540</item>
+        <item>2189</item>
+        <item>85</item>
+    </integer-array>
 </resources>

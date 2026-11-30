@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     Copyright (C) 2026 The LineageOS Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <!-- Pixel pitch of the device in micrometers per pixel (1080x2412, ~394 DPI -> 64.54 um/px) -->
+    <item name="pixel_pitch" format="float" type="dimen">64.54</item>
+
+    <!-- Margin to position keyguard indication area (charging/owner text) below UDFPS bounds -->
+    <dimen name="keyguard_indication_margin_bottom">0dp</dimen>
+
+    <!-- Margin to position ambient indication area on AOD below UDFPS bounds -->
+    <dimen name="ambient_indication_margin_bottom">0dp</dimen>
+
+    <!-- Text padding and min height to prevent multi-line collision with low UDFPS sensor -->
+    <dimen name="keyguard_indication_text_min_height">24dp</dimen>
+    <dimen name="keyguard_indication_bottom_padding">0dp</dimen>
+
+    <!-- Burn-in protection offsets (max 1mm) -->
+    <dimen name="udfps_burn_in_offset_x">7px</dimen>
+    <dimen name="udfps_burn_in_offset_y">15px</dimen>
+</resources>
