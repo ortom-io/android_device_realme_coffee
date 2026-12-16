@@ -9,9 +9,6 @@
 /(odm|vendor/odm)/bin/hw/mdm_feature    u:object_r:vendor_mdm_feature_exec:s0
 /dev/mdmfeature                         u:object_r:vendor_mdmfeature_device:s0
 
-# Power
-/vendor/bin/hw/android\.hardware\.power-service-qti    u:object_r:hal_power_default_exec:s0
-
 # PowerStats
 /(odm|vendor/odm)/bin/hw/android\.hardware\.power\.stats-impl\.oplus    u:object_r:hal_power_stats_default_exec:s0
 

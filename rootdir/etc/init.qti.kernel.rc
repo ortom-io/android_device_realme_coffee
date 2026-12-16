@@ -206,6 +206,9 @@ on property:sys.boot_completed=1
     start kernel-boot
     start kernel-post-boot
 
+on property:vendor.post_boot.parsed=1
+    setprop vendor.powerhal.init 1
+
 on charger
     start kernel-post-boot
 

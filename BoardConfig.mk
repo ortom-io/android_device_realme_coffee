@@ -216,8 +216,8 @@ $(call soong_config_set_bool,OPLUS_LINEAGE_TOUCH_HAL,ENABLE_TG,true)
 # Vibrator
 $(call soong_config_set_bool,OPLUS_LINEAGE_VIBRATOR_HAL,RICHTAP_V4_EFFECTS,true)
 
-# Omit QTI perfd dlopen/dlsym UAH hooks so libqti-perfd uses native QTI sysfs perflock
-$(call soong_config_set_bool,OPLUS_UAH_CLIENT,OMIT_PERFD_HOOKS,true)
+# Power
+$(call soong_config_set,power_libperfmgr,mode_extension_lib,//hardware/oplus/power:power-ext-oplus)
 
 # Wi-Fi
 BOARD_WLAN_DEVICE := qcwcn
@@ -235,6 +235,7 @@ WIFI_FEATURE_SUPPLICANT_11AX := true
 
 # SEPolicy
 BOARD_VENDOR_SEPOLICY_DIRS += $(DEVICE_PATH)/sepolicy/vendor
+include device/lineage/sepolicy/libperfmgr/sepolicy.mk
 include device/qcom/sepolicy_vndr/SEPolicy.mk
 include hardware/oplus/sepolicy/qti/SEPolicy.mk
 

@@ -52,7 +52,7 @@ vendor.audio.feature.hifi_audio.enable=false
 vendor.audio.feature.hwdep_cal.enable=false
 vendor.audio.feature.incall_music.enable=true
 vendor.audio.feature.keep_alive.enable=true
-vendor.audio.feature.kpi_optimize.enable=true
+vendor.audio.feature.kpi_optimize.enable=false
 vendor.audio.feature.maxx_audio.enable=false
 vendor.audio.feature.multi_voice_session.enable=true
 vendor.audio.feature.ras.enable=false
@@ -149,6 +149,7 @@ ro.vendor.oplus.display.cwb.postprocess=1
 ro.vendor.oplus.display.cwb.roi=1
 vendor.display.comp_mask=0
 vendor.display.disable_3d_adaptive_tm=1
+vendor.display.disable_cwb_idle_fallback=1
 vendor.display.disable_content_fps_hint=0
 vendor.display.disable_excl_rect=0
 vendor.display.disable_excl_rect_partial_fb=1
@@ -187,8 +188,12 @@ debug.stagefright.c2inputsurface=-1
 debug.stagefright.ccodec=4
 debug.stagefright.omx_default_rank=0
 
-# Perf
-ro.vendor.extension_library=libqti-perfd-client.so
+# Power
+debug.hwui.use_hint_manager=true
+debug.sf.enable_adpf_cpu_hint=true
+vendor.powerhal.disp.idle_support=false
+vendor.powerhal.interaction.min=600
+vendor.powerhal.interaction.offset=250
 
 # Radio
 persist.radio.multisim.config=dsds
@@ -245,7 +250,6 @@ ro.vendor.beluga.c=0x4800
 ro.vendor.beluga.p=0x3
 ro.vendor.beluga.s=0x900
 ro.vendor.beluga.t=0x240
-ro.vendor.perf-hal.ver=2.3
 ro.vendor.qspm.enable=true
 ro.virtual_ab.compression.enabled=true
 sys.usb.mtp.batchcancel=1
