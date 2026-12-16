@@ -89,22 +89,6 @@ vendor/lib/vendor.qti.hardware.alarm@1.0.so
 vendor/lib64/hw/vendor.qti.hardware.alarm@1.0-impl.so
 vendor/lib64/vendor.qti.hardware.alarm@1.0.so
 
-# ANT
-system_ext/lib/com.qualcomm.qti.ant@1.0.so
-system_ext/lib64/com.qualcomm.qti.ant@1.0.so
-
-# ANT firmware
-odm/vendor/firmware/antdtx.b00
-odm/vendor/firmware/antdtx.b01
-odm/vendor/firmware/antdtx.b02
-odm/vendor/firmware/antdtx.b03
-odm/vendor/firmware/antdtx.b04
-odm/vendor/firmware/antdtx.b05
-odm/vendor/firmware/antdtx.b06
-odm/vendor/firmware/antdtx.b07
-odm/vendor/firmware/antdtx.b08
-odm/vendor/firmware/antdtx.mdt
-
 # Audio
 vendor/lib/libdiag.so
 vendor/lib/libjson.so
@@ -128,10 +112,6 @@ odm/lib64/libspatializerparamstorage.so
 # Audio configs
 
 # Audio calibration
-
-# Automotive
-vendor/lib/vendor.qti.hardware.automotive.vehicle@1.0.so
-vendor/lib64/vendor.qti.hardware.automotive.vehicle@1.0.so
 
 # Bluetooth
 vendor/bin/hw/android.hardware.bluetooth@1.0-service-qti
@@ -1903,7 +1883,6 @@ vendor/lib/libdisplayqos.so
 vendor/lib/libdisplayskuutils.so
 vendor/lib/libgsl.so
 vendor/lib/libllvm-glnext.so
-vendor/lib/libpwirisfeature.so
 vendor/lib/libsdm-color.so
 vendor/lib/libsdm-disp-vndapis.so
 vendor/lib/libsdmextension.so
@@ -1939,8 +1918,6 @@ vendor/lib64/libdisplayqos.so
 vendor/lib64/libdisplayskuutils.so
 vendor/lib64/libgsl.so
 vendor/lib64/libllvm-glnext.so
-vendor/lib64/libpwirisfeature.so
-vendor/lib64/libpwirishalwrapper.so
 vendor/lib64/libsdm-color.so
 vendor/lib64/libsdm-disp-vndapis.so
 vendor/lib64/libsdmextension.so
@@ -1963,27 +1940,6 @@ vendor/lib64/vendor.qti.hardware.display.config-V5-ndk_platform.so
 vendor/lib64/vendor.qti.hardware.display.config-V6-ndk_platform.so
 vendor/lib64/vendor.qti.hardware.display.config-V7-ndk_platform.so
 vendor/lib64/vendor.qti.hardware.qdutils_disp@1.0.so
-
-# Display (Pixelworks)
-system/lib64/vendor.pixelworks.hardware.display-V1-ndk.so
-system/lib64/vendor.pixelworks.hardware.display@1.2.so;MODULE_SUFFIX=_system
-system/lib64/vendor.pixelworks.hardware.feature-V1-ndk.so
-system/lib64/vendor.pixelworks.hardware.feature@1.1.so;MODULE_SUFFIX=_system
-system_ext/lib64/vendor.pixelworks.hardware.display@1.0.so;MODULE_SUFFIX=_system_ext
-system_ext/lib64/vendor.pixelworks.hardware.display@1.1.so;MODULE_SUFFIX=_system_ext
-system_ext/lib64/vendor.pixelworks.hardware.feature@1.0.so;MODULE_SUFFIX=_system_ext
-vendor/lib/vendor.pixelworks.hardware.display@1.0.so
-vendor/lib/vendor.pixelworks.hardware.display@1.1.so
-vendor/lib/vendor.pixelworks.hardware.display@1.2.so
-vendor/lib/vendor.pixelworks.hardware.feature-V1-ndk_platform.so
-vendor/lib/vendor.pixelworks.hardware.feature@1.0.so
-vendor/lib/vendor.pixelworks.hardware.feature@1.1.so
-vendor/lib64/vendor.pixelworks.hardware.display@1.0.so
-vendor/lib64/vendor.pixelworks.hardware.display@1.1.so
-vendor/lib64/vendor.pixelworks.hardware.display@1.2.so
-vendor/lib64/vendor.pixelworks.hardware.feature-V1-ndk_platform.so
-vendor/lib64/vendor.pixelworks.hardware.feature@1.0.so
-vendor/lib64/vendor.pixelworks.hardware.feature@1.1.so
 
 # Display configs
 vendor/etc/display/DPU660.xml
@@ -2193,10 +2149,6 @@ vendor/etc/seccomp_policy/vendor.qti.hardware.dsp.policy
 vendor/lib/vendor.qti.hardware.dsp@1.0.so
 vendor/lib64/vendor.qti.hardware.dsp@1.0.so
 
-# Face
-odm/lib/libstfaceunlockocl.so
-odm/lib64/libstfaceunlockocl.so
-
 # Fingerprint
 odm/bin/hw/vendor.oplus.hardware.biometrics.fingerprint@2.1-service_uff;DISABLE_CHECKELF
 odm/bin/init.oplus.fingerprints.sh
@@ -2214,10 +2166,6 @@ vendor/lib/vendor.qti.hardware.fingerprint@1.0.so
 vendor/lib64/vendor.qti.hardware.fingerprint@1.0.so
 
 # FM
-system/lib/vendor.qti.hardware.fm-V1-ndk.so
-system/lib64/vendor.qti.hardware.fm-V1-ndk.so
-system_ext/lib/vendor.qti.hardware.fm@1.0.so;MODULE_SUFFIX=_system_ext
-system_ext/lib64/vendor.qti.hardware.fm@1.0.so;MODULE_SUFFIX=_system_ext
 vendor/lib/libqmi.so
 vendor/lib64/libqmi.so
 vendor/lib64/vendor.qti.hardware.fm@1.0.so
@@ -2419,18 +2367,6 @@ odm/lib64/libsecurity_event_dcs_vnd.so
 odm/lib64/vendor.oplus.hardware.fido.fido2ca-V1-ndk_platform.so
 odm/lib64/vendor.oplus.hardware.fido.fido2ca@1.0.so
 odm/lib64/vendor.oplus.hardware.fido.fidoca-V1-ndk_platform.so
-
-# Payment firmware
-odm/vendor/firmware/alipay.b00
-odm/vendor/firmware/alipay.b01
-odm/vendor/firmware/alipay.b02
-odm/vendor/firmware/alipay.b03
-odm/vendor/firmware/alipay.b04
-odm/vendor/firmware/alipay.b05
-odm/vendor/firmware/alipay.b06
-odm/vendor/firmware/alipay.b07
-odm/vendor/firmware/alipay.b08
-odm/vendor/firmware/alipay.mdt
 
 # Power
 odm/bin/hw/android.hardware.power.stats-impl.oplus
@@ -3340,20 +3276,13 @@ vendor/lib64/vendor.qti.hardware.wifidisplaysession@1.0.so;MODULE_SUFFIX=_vendor
 vendor/lib64/vendor.qti.hardware.wifidisplaysessionl@1.0-halimpl.so
 
 # Miscellaneous
-odm/bin/hw/HbpCtrlClient
 odm/bin/hw/gauged
 odm/bin/hw/mdm_feature
 odm/bin/hw/subsys_daemon
 odm/bin/init.subsys.sh
 odm/bin/hw/vendor.oplus.hardware.cryptoeng@1.0-service
 odm/bin/hw/vendor.oplus.hardware.mmdisplayfeature@1.0-service
-odm/bin/hw/vendor.oplus.hardware.rpmh-V1-service
-odm/bin/cwb_utils
 odm/bin/iwpriv
-odm/bin/oldc_vnd
-odm/bin/oplus_sys_daemon
-odm/bin/opnscr_aidl
-odm/bin/touchDaemon
 odm/bin/wifisar
 odm/etc/23683/flags.prop
 odm/etc/ThermalServiceConfig/sys_thermal_config.xml
@@ -3364,17 +3293,11 @@ odm/etc/init/init.SN100x.nfc.rc
 odm/etc/init/init.camera_process.rc
 odm/etc/init/init.camera_upate.rc
 odm/etc/init/init.multimedia.rc
-odm/etc/init/init.network.rc
-odm/etc/init/init.oplus.sensor.rc
 odm/etc/init/init.oppo.reserve.rc
-odm/etc/init/init.performance.rc
-odm/etc/init/init.touchDaemon.rc
-odm/etc/init/init.vendor.oplus.connectivity.rc
 odm/etc/init/mdm_feature.rc
 odm/etc/init/subsys_daemon.rc
 odm/etc/init/vendor.oplus.hardware.cryptoeng@1.0-service_FDE.rc
 odm/etc/init/vendor.oplus.hardware.mmdisplayfeature@1.0-service.rc
-odm/etc/init/vendor.oplus.hardware.rpmh-V1-service.rc
 odm/etc/misc/oplusLights.xml
 odm/etc/normalize/flags.prop
 odm/etc/power_profile/power_monitor_config.xml
@@ -3388,7 +3311,6 @@ odm/etc/vintf/manifest/manifest_oplus_displaypanelfeature.xml
 odm/etc/vintf/manifest/manifest_oplus_fingerprint_aidl_v1.xml
 odm/etc/vintf/manifest/manifest_oplus_mmdisplayfeature.xml
 odm/etc/vintf/manifest/manifest_oplus_sendextcamcmd.xml
-odm/etc/vintf/manifest/manifest_rpmh_aidl.xml
 odm/etc/vintf/manifest/manifest_secure_element.xml
 odm/etc/vintf/manifest/manifest_touch_aidl.xml
 odm/etc/vintf/network_manifest_dsds.xml
@@ -3545,7 +3467,6 @@ odm/lib/vendor.oplus.hardware.appradio@1.0.so
 odm/lib/vendor.oplus.hardware.cryptoeng-V1-ndk_platform.so
 odm/lib/vendor.oplus.hardware.cryptoeng@1.0.so
 odm/lib/vendor.oplus.hardware.orms@1.0.so
-odm/lib/vendor.oplus.hardware.rpmh-V1-ndk_platform.so
 odm/lib/vendor.oplus.hardware.transfer-V1-ndk_platform.so
 odm/lib64/QNN_lib/libPlatformValidatorShared.so;MODULE_SUFFIX=_qnn
 odm/lib64/QNN_lib/libQnnCpu.so
@@ -3742,7 +3663,6 @@ odm/lib64/vendor.oplus.hardware.appradio@1.0.so
 odm/lib64/vendor.oplus.hardware.cryptoeng-V1-ndk_platform.so
 odm/lib64/vendor.oplus.hardware.cryptoeng@1.0.so
 odm/lib64/vendor.oplus.hardware.orms@1.0.so
-odm/lib64/vendor.oplus.hardware.rpmh-V1-ndk_platform.so
 odm/lib64/vendor.oplus.hardware.transfer-V1-ndk_platform.so
 odm/vendor/etc/wifi/WCNSS_qcom_cfg.ini
 odm/vendor/etc/excluded-input-devices.xml
@@ -3796,7 +3716,6 @@ odm/vendor/firmware/uff_spi.b06
 odm/vendor/firmware/uff_spi.b07
 odm/vendor/firmware/uff_spi.b08
 odm/vendor/firmware/uff_spi.mdt
-odm/init.oplus.face.rc
 odm/init.oplus.fingerprints.rc
 odm/init.oplus.seccommon.rc
 odm/vendor.aac.hardware.richtap.vibrator-timestamp
@@ -4336,5 +4255,3 @@ vendor/lib64/vendor.libdpmfdmgr.so
 vendor/lib64/vendor.libdpmframework.so;DISABLE_CHECKELF
 vendor/lib64/vendor.libdpmtcm.so
 vendor/lib64/vendor.libmwqemiptablemgr.so
-vendor/oplus/media/oplus_ftm.wav
-vendor/oplus/media/oplus_ftm_smart_pa.wav

@@ -98,14 +98,8 @@ blob_fixups: blob_fixups_user_type = {
         'vendor/lib64/libmidasserviceintf_aidl.so',
     ): blob_fixup()
         .replace_needed('android.frameworks.stats-V1-ndk_platform.so', 'android.frameworks.stats-V1-ndk.so'),
-    (
-        'odm/bin/hw/HbpCtrlClient',
-        'odm/bin/hw/vendor-oplus-hardware-touch-V2-service',
-    ): blob_fixup()
+    'odm/bin/hw/vendor-oplus-hardware-touch-V2-service': blob_fixup()
         .replace_needed('vendor.oplus.hardware.touch-V2-ndk_platform.so', 'vendor.oplus.hardware.touch-V2-ndk.so'),
-    'odm/bin/touchDaemon': blob_fixup()
-        .replace_needed('vendor.oplus.hardware.touch-V2-ndk_platform.so', 'vendor.oplus.hardware.touch-V2-ndk.so')
-        .replace_needed('libtinyxml2.so', 'libtinyxml2-v34.so'),
     'odm/bin/hw/vendor.oplus.hardware.cryptoeng@1.0-service': blob_fixup()
         .replace_needed('vendor.oplus.hardware.biometrics.fingerprintpay-V1-ndk_platform.so', 'vendor.oplus.hardware.biometrics.fingerprintpay-V1-ndk.so'),
     (
