@@ -2196,12 +2196,6 @@ vendor/lib64/vendor.qti.hardware.dsp@1.0.so
 # Face
 odm/lib/libstfaceunlockocl.so
 odm/lib64/libstfaceunlockocl.so
-vendor/lib/libcamera2ndk_vendor.so
-vendor/lib64/libcamera2ndk_vendor.so
-vendor/lib64/vendor.qti.hardware.secureprocessor.common@1.0-helper.so
-vendor/lib64/vendor.qti.hardware.secureprocessor.common@1.0.so
-vendor/lib64/vendor.qti.hardware.secureprocessor.config@1.0.so
-vendor/lib64/vendor.qti.hardware.secureprocessor.device@1.0.so
 
 # Fingerprint
 odm/bin/hw/vendor.oplus.hardware.biometrics.fingerprint@2.1-service_uff;DISABLE_CHECKELF
@@ -2225,15 +2219,12 @@ system/lib64/vendor.qti.hardware.fm-V1-ndk.so
 system_ext/lib/vendor.qti.hardware.fm@1.0.so;MODULE_SUFFIX=_system_ext
 system_ext/lib64/vendor.qti.hardware.fm@1.0.so;MODULE_SUFFIX=_system_ext
 vendor/lib/libqmi.so
-vendor/lib/vendor.qti.hardware.fm@1.0.so
 vendor/lib64/libqmi.so
 vendor/lib64/vendor.qti.hardware.fm@1.0.so
 
 # Gatekeeper
 vendor/bin/hw/android.hardware.gatekeeper@1.0-service-qti
-vendor/bin/hw/vendor.qti.hardware.secureprocessor@1.0
 vendor/etc/init/android.hardware.gatekeeper@1.0-service-qti.rc
-vendor/etc/init/vendor.qti.hardware.secureprocessor@1.0.rc
 vendor/lib/hw/android.hardware.gatekeeper@1.0-impl-qti.so
 vendor/lib64/hw/android.hardware.gatekeeper@1.0-impl-qti.so
 
@@ -2272,7 +2263,6 @@ vendor/lib/liblowi_client.so
 vendor/lib/liblowi_common.so
 vendor/lib/libpal_net_if.so
 vendor/lib/libperipheral_client.so
-vendor/lib/libqcc_file_agent.so
 vendor/lib/libqmi_csi.so
 vendor/lib/libsys_info_cache.so
 vendor/lib/libxtadapter.so
@@ -2420,16 +2410,6 @@ odm/lib64/libhta_hexagon_runtime_snpe.so
 odm/etc/nfc/sn220u.bin_sn220tu_fw_01_01_45:vendor/firmware/sn220u.bin
 odm/lib64/libsn220u_fw.so:vendor/lib64/libsn220u_fw.so;MAKE_COPY_RULE_ONLY
 
-# PASR
-vendor/lib/libpasrutils.so
-vendor/lib/vendor.qti.memory.pasrmanager@1.0.so
-vendor/lib/vendor.qti.memory.pasrmanager@1.1.so
-vendor/lib/vendor.qti.power.pasrmanager@1.0.so
-vendor/lib64/libpasrutils.so
-vendor/lib64/vendor.qti.memory.pasrmanager@1.0.so
-vendor/lib64/vendor.qti.memory.pasrmanager@1.1.so
-vendor/lib64/vendor.qti.power.pasrmanager@1.0.so
-
 # Payment (oplus)
 odm/lib/libsecurity_event_dcs_vnd.so
 odm/lib/vendor.oplus.hardware.fido.fido2ca-V1-ndk_platform.so
@@ -2477,73 +2457,20 @@ vendor/etc/pwr/VendorScenarioPowerOptFeature.xml
 vendor/etc/pwr/VideoPowerOptFeature.xml
 
 # QCC
-system_ext/lib/libqcc_file_agent_sys.so
-system_ext/lib/vendor.qti.hardware.qccsyshal@1.0.so;MODULE_SUFFIX=_system_ext
-system_ext/lib/vendor.qti.hardware.qccsyshal@1.1.so;MODULE_SUFFIX=_system_ext
-system_ext/lib/vendor.qti.hardware.qccsyshal@1.2.so
-system_ext/lib/vendor.qti.hardware.qccvndhal@1.0.so;MODULE_SUFFIX=_system_ext
-system_ext/lib/vendor.qti.qccvndhal_aidl-V1-ndk.so
-system_ext/lib64/libqcc_file_agent_sys.so
-system_ext/lib64/vendor.qti.hardware.qccsyshal@1.0.so;MODULE_SUFFIX=_system_ext
-system_ext/lib64/vendor.qti.hardware.qccsyshal@1.1.so;MODULE_SUFFIX=_system_ext
-system_ext/lib64/vendor.qti.hardware.qccsyshal@1.2.so
-system_ext/lib64/vendor.qti.hardware.qccvndhal@1.0.so;MODULE_SUFFIX=_system_ext
-system_ext/lib64/vendor.qti.qccvndhal_aidl-V1-ndk.so
-vendor/lib/hw/vendor.qti.hardware.qccvndhal@1.0-impl.so
-vendor/lib/vendor.qti.hardware.qccsyshal@1.0.so
-vendor/lib/vendor.qti.hardware.qccsyshal@1.1.so
-vendor/lib/vendor.qti.hardware.qccvndhal@1.0-halimpl.so
-vendor/lib/vendor.qti.hardware.qccvndhal@1.0.so
-vendor/lib64/hw/vendor.qti.hardware.qccvndhal@1.0-impl.so
 vendor/lib64/vendor.qti.hardware.qccsyshal@1.0.so
 vendor/lib64/vendor.qti.hardware.qccsyshal@1.1.so
-vendor/lib64/vendor.qti.hardware.qccvndhal@1.0-halimpl.so
-vendor/lib64/vendor.qti.hardware.qccvndhal@1.0.so
 
 # QESD
-system_ext/etc/vintf/manifest/vendor.qti.qesdsys.service.xml
-system_ext/lib/vendor.qti.qesdhal@1.0.so
-system_ext/lib/vendor.qti.qesdhal@1.1.so
-system_ext/lib/vendor.qti.qesdhal@1.2.so
-system_ext/lib/vendor.qti.qesdhalaidl-V2-ndk.so
-system_ext/lib64/vendor.qti.qesdhal@1.0.so
-system_ext/lib64/vendor.qti.qesdhal@1.1.so
-system_ext/lib64/vendor.qti.qesdhal@1.2.so
-system_ext/lib64/vendor.qti.qesdhalaidl-V2-ndk.so
-vendor/bin/qesdk-manager
-vendor/bin/sensors-qesdk
-vendor/etc/init/qesdk-manager.rc
 vendor/lib/libminksocket_vendor.so
-vendor/lib/libqesdk.so
-vendor/lib/libqesdk_manager.so
 vendor/lib/libqrtr.so
 vendor/lib/libssc.so
-vendor/lib/vendor.qti.qesdsys-V1-ndk_platform.so
 vendor/lib64/libminksocket_vendor.so
-vendor/lib64/libqesdk.so
-vendor/lib64/libqesdk_manager.so
 vendor/lib64/libqrtr.so
 vendor/lib64/libssc.so
-vendor/lib64/vendor.qti.qesdhal@1.0.so;MODULE_SUFFIX=_vendor
-vendor/lib64/vendor.qti.qesdhal@1.1-impl.so
-vendor/lib64/vendor.qti.qesdhal@1.1.so;MODULE_SUFFIX=_vendor
-vendor/lib64/vendor.qti.qesdsys-V1-ndk_platform.so
 
 # QSPM
-system_ext/lib/vendor.qti.qspmhal-V1-ndk.so
-system_ext/lib/vendor.qti.qspmhal@1.0.so;MODULE_SUFFIX=_system_ext
-system_ext/lib64/vendor.qti.qspmhal-V1-ndk.so
-system_ext/lib64/vendor.qti.qspmhal@1.0.so;MODULE_SUFFIX=_system_ext
-vendor/bin/vendor.qti.qspmhal@1.0-service
-vendor/etc/init/vendor.qti.qspmhal@1.0-service.rc
-vendor/etc/seccomp_policy/qspm.policy
-vendor/lib/vendor.qti.qspmhal@1.0-impl.so
 vendor/lib/vendor.qti.qspmhal@1.0.so
-vendor/lib64/vendor.qti.qspmhal@1.0-impl.so
 vendor/lib64/vendor.qti.qspmhal@1.0.so
-
-# QXR
-system_ext/lib64/vendor.qti.hardware.qxr-V1-ndk.so
 
 # Radio
 product/lib/vendor.qti.hardware.radio.internal.deviceinfo@1.0.so;MODULE_SUFFIX=_product
@@ -2567,8 +2494,6 @@ system_ext/lib/vendor.qti.hardware.radio.uim_remote_client@1.0.so;MODULE_SUFFIX=
 system_ext/lib/vendor.qti.hardware.radio.uim_remote_client@1.1.so;MODULE_SUFFIX=_system_ext
 system_ext/lib/vendor.qti.hardware.radio.uim_remote_client@1.2.so;MODULE_SUFFIX=_system_ext
 system_ext/lib/vendor.qti.hardware.radio.uim_remote_server@1.0.so;MODULE_SUFFIX=_system_ext
-system_ext/lib64/vendor.qti.hardware.embmssl@1.0.so;MODULE_SUFFIX=_system_ext
-system_ext/lib64/vendor.qti.hardware.embmssl@1.1.so;MODULE_SUFFIX=_system_ext
 system_ext/lib64/vendor.qti.hardware.embmsslaidl-V2-ndk.so
 system_ext/lib64/vendor.qti.hardware.radio.am@1.0.so;MODULE_SUFFIX=_system_ext
 system_ext/lib64/vendor.qti.hardware.radio.qtiradio@1.0.so;MODULE_SUFFIX=_system_ext
@@ -2722,8 +2647,6 @@ vendor/lib64/qcrild_libqcrilnrutils.so
 vendor/lib64/qtiPeripheralMgr.so
 vendor/lib64/qtiril-utils.so
 vendor/lib64/qtiwakelock.so
-vendor/lib64/vendor.qti.hardware.embmssl@1.0.so
-vendor/lib64/vendor.qti.hardware.embmssl@1.1.so
 vendor/lib64/vendor.qti.hardware.radio.am@1.0.so
 vendor/lib64/vendor.qti.hardware.radio.atcmdfwd@1.0.so
 vendor/lib64/vendor.qti.hardware.radio.internal.deviceinfo@1.0.so
@@ -3113,36 +3036,10 @@ odm/firmware/tp/23611/LIMIT_S3910_TIANMA.img
 odm/firmware/tp/23611/LIMIT_S3910_TIANMA_AGING.img
 
 # Trusted UI
-vendor/bin/hw/vendor.qti.hardware.trustedui@1.0-service-qti
-vendor/bin/hw/vendor.qti.hardware.tui_comm@1.0-service-qti
-vendor/etc/init/vendor.qti.hardware.trustedui@1.0-service-qti.rc
-vendor/etc/init/vendor.qti.hardware.tui_comm@1.0-service-qti.rc
-vendor/lib/libTouchInputVM.so
-vendor/lib/libTrustedInput.so
-vendor/lib/libTrustedInputTZ.so
-vendor/lib/libTrustedUI.so
-vendor/lib/libTrustedUITZ.so
-vendor/lib/libTrustedUIVM.so
 vendor/lib/libcpion.so
-vendor/lib/libsi.so
 vendor/lib/libtrustedapploader.so
-vendor/lib/vendor.qti.hardware.trustedui@1.0.so
-vendor/lib/vendor.qti.hardware.trustedui@1.1.so
-vendor/lib/vendor.qti.hardware.trustedui@1.2.so
-vendor/lib/vendor.qti.hardware.tui_comm@1.0.so
-vendor/lib64/libTouchInputVM.so
-vendor/lib64/libTrustedInput.so
-vendor/lib64/libTrustedInputTZ.so
-vendor/lib64/libTrustedUI.so
-vendor/lib64/libTrustedUITZ.so
-vendor/lib64/libTrustedUIVM.so
 vendor/lib64/libcpion.so
-vendor/lib64/libsi.so
 vendor/lib64/libtrustedapploader.so
-vendor/lib64/vendor.qti.hardware.trustedui@1.0.so
-vendor/lib64/vendor.qti.hardware.trustedui@1.1.so
-vendor/lib64/vendor.qti.hardware.trustedui@1.2.so
-vendor/lib64/vendor.qti.hardware.tui_comm@1.0.so
 
 # Vibrator
 vendor/lib64/libaacvibrator.so
@@ -3904,69 +3801,41 @@ odm/init.oplus.fingerprints.rc
 odm/init.oplus.seccommon.rc
 odm/vendor.aac.hardware.richtap.vibrator-timestamp
 vendor/app/CACertService/CACertService.apk
-vendor/bin/hw/vendor.qti.psiclient@1.0-service
-vendor/bin/ccid_daemon_nr
-vendor/bin/cnss_diag
-vendor/bin/e_loop
 vendor/bin/edgnss-daemon
-vendor/bin/embmsslServer
 vendor/bin/engine-service
-vendor/bin/get_sleep_info
 vendor/bin/hal_proxy_daemon
 vendor/bin/imsdaemon
 vendor/bin/irsc_util
 vendor/bin/loadalgo
 vendor/bin/lowirpcd
-vendor/bin/mlid
-vendor/bin/mmid
-vendor/bin/modemManager
 vendor/bin/msm_irqbalance
 vendor/bin/pm-proxy
 vendor/bin/pm-service
 vendor/bin/pmic_key_reset
 vendor/bin/ppd
-vendor/bin/qdcmss
-vendor/bin/qdss_qmi_helper
-vendor/bin/qmipriod
-vendor/bin/qms
 vendor/bin/qtigetprop
 vendor/bin/qtisetprop
-vendor/bin/shsusrd
 vendor/bin/ssgqmigd
 vendor/bin/ssgqmigd64
 vendor/bin/ssr_setup
-vendor/bin/subsystem_ramdump
-vendor/bin/trusteduilistener
 vendor/bin/ubwcconvert
 vendor/bin/vendor.dpmd
 vendor/bin/vendor_cmd_tool
-vendor/bin/vmmgr
-vendor/bin/wdsdaemon
 vendor/etc/data/dsi_config.xml
 vendor/etc/data/netmgr_config.xml
 vendor/etc/default-permissions/com.qualcomm.qti.cne.xml
 vendor/etc/dpm_vndr/vendor.dpm.conf
 vendor/etc/init/imsdaemon.rc
-vendor/etc/init/init.embmssl_server.rc
 vendor/etc/init/init.qti.media.rc
 vendor/etc/init/init.qti.qcv.rc
 vendor/etc/init/init.qti.touch_boot.rc
 vendor/etc/init/init.vendor.sensors.rc
 vendor/etc/init/init.vendor.wlan.rc
 vendor/etc/init/loc-launcher.rc
-vendor/etc/init/modemManager.rc
-vendor/etc/init/qdcmss.rc
-vendor/etc/init/qmipriod.rc
-vendor/etc/init/qms.rc
-vendor/etc/init/shsusrd.rc
-vendor/etc/init/trusteduilistener.rc
 vendor/etc/init/vendor.dpmd.rc
-vendor/etc/init/vendor.qti.psiclient@1.0-service.rc
-vendor/etc/init/vendor.sensors.qesdk.rc
 vendor/etc/init/vendor.sensors.qti.rc
 vendor/etc/init/vendor.sensors.sscrpcd.rc
 vendor/etc/init/vendor.wlan.lowirpcd.rc
-vendor/etc/init/vmmgr.rc
 vendor/etc/lm/prekill/prekill_2GB.data
 vendor/etc/lm/prekill/prekill_4GB.data
 vendor/etc/lm/prekill/prekill_6GB.data
@@ -4109,7 +3978,6 @@ vendor/lib/libGPreqcancel.so
 vendor/lib/libPanelChaplin.so
 vendor/lib/libQTEEConnector_listener.so
 vendor/lib/libQcelp13SwCodec.so
-vendor/lib/libTrustedInputUtils.so
 vendor/lib/libadm.so
 vendor/lib/libadreno_app_profiles.so
 vendor/lib/libaidenoiser.so
@@ -4118,7 +3986,6 @@ vendor/lib/libbacklight-calib.so
 vendor/lib/libbase64.so
 vendor/lib/libbatching.so
 vendor/lib/libbitmlengine.so
-vendor/lib/libbt-hidlclient.so
 vendor/lib/libbtnv.so
 vendor/lib/libcacertclient.so
 vendor/lib/libcamera_nn_stub.so
@@ -4211,7 +4078,6 @@ vendor/lib/libqcrildataqos.so
 vendor/lib/libqdcm-algo.so
 vendor/lib/libqdcm-json-mode-parser.so
 vendor/lib/libqdcm-mode-parser.so
-vendor/lib/libqdma_file_agent.so
 vendor/lib/libqdp.so
 vendor/lib/libqdpr.so
 vendor/lib/libqisl.so
@@ -4237,7 +4103,6 @@ vendor/lib/libril-qc-radioconfig.so
 vendor/lib/librpmb.so
 vendor/lib/libsdm-colormgr-algo.so
 vendor/lib/libsdsprpc.so
-vendor/lib/libsecureui_svcsock.so
 vendor/lib/libsfeShiftExtrapolation.so
 vendor/lib/libshsusr_verinfo.so
 vendor/lib/libskewknob.so
@@ -4297,7 +4162,6 @@ vendor/lib64/libGPreqcancel.so
 vendor/lib64/libPanelChaplin.so
 vendor/lib64/libQTEEConnector_listener.so
 vendor/lib64/libQcelp13SwCodec.so
-vendor/lib64/libTrustedInputUtils.so
 vendor/lib64/libadm.so
 vendor/lib64/libadreno_app_profiles.so
 vendor/lib64/libaidenoiser.so
@@ -4306,7 +4170,6 @@ vendor/lib64/libbacklight-calib.so
 vendor/lib64/libbase64.so
 vendor/lib64/libbatching.so
 vendor/lib64/libbitmlengine.so
-vendor/lib64/libbt-hidlclient.so
 vendor/lib64/libbtnv.so
 vendor/lib64/libcacertclient.so
 vendor/lib64/libcamera_nn_stub.so
@@ -4326,7 +4189,6 @@ vendor/lib64/libdrmtime.so
 vendor/lib64/libdsd2pcm.so
 vendor/lib64/libeai_fixed.so
 vendor/lib64/libeai_float.so
-vendor/lib64/libembmsservice.so
 vendor/lib64/libengineplugin.so
 vendor/lib64/libesesbprovision.so
 vendor/lib64/libfastcrc.so
@@ -4412,7 +4274,6 @@ vendor/lib64/libqcrildataqos.so
 vendor/lib64/libqdcm-algo.so
 vendor/lib64/libqdcm-json-mode-parser.so
 vendor/lib64/libqdcm-mode-parser.so
-vendor/lib64/libqdma_file_agent.so
 vendor/lib64/libqdp.so
 vendor/lib64/libqdpr.so
 vendor/lib64/libqisl.so
@@ -4441,7 +4302,6 @@ vendor/lib64/libril-qc-radioconfig.so
 vendor/lib64/librpmb.so
 vendor/lib64/libsdm-colormgr-algo.so
 vendor/lib64/libsdsprpc.so
-vendor/lib64/libsecureui_svcsock.so
 vendor/lib64/libsfeShiftExtrapolation.so
 vendor/lib64/libshsusr_verinfo.so
 vendor/lib64/libskewknob.so
