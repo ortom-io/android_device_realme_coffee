@@ -153,16 +153,11 @@ PRODUCT_CHARACTERISTICS := nosdcard
 # Rootdir
 PRODUCT_PACKAGES += \
     init.class_main.sh \
-    init.crda.sh \
     init.kernel.post_boot-parrot.sh \
     init.kernel.post_boot.sh \
-    init.mdm.sh \
     init.qcom.class_core.sh \
-    init.qcom.coex.sh \
     init.qcom.early_boot.sh \
     init.qcom.efs.sync.sh \
-    init.qcom.post_boot.sh \
-    init.qcom.sdio.sh \
     init.qcom.sensors.sh \
     init.qcom.sh \
     init.qcom.usb.sh \
@@ -181,8 +176,6 @@ PRODUCT_PACKAGES += \
     init.qcom.usb.rc \
     init.qti.kernel.rc \
     init.target.rc \
-    init.wlan.qcom.rc \
-    init.wlan.target.rc \
     init.recovery.qcom.rc \
     ueventd.qcom.rc
 
