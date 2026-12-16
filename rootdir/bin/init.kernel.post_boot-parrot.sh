@@ -140,7 +140,7 @@ echo 128 > /proc/sys/kernel/sched_util_clamp_min_rt_default
 echo "walt" > /sys/devices/system/cpu/cpufreq/policy0/scaling_governor
 echo 0 > /sys/devices/system/cpu/cpufreq/policy0/walt/down_rate_limit_us
 echo 0 > /sys/devices/system/cpu/cpufreq/policy0/walt/up_rate_limit_us
-echo 1110000 > /sys/devices/system/cpu/cpufreq/policy0/walt/hispeed_freq
+echo 1113600 > /sys/devices/system/cpu/cpufreq/policy0/walt/hispeed_freq
 echo 691200 > /sys/devices/system/cpu/cpufreq/policy0/scaling_min_freq
 echo 85 > /sys/devices/system/cpu/cpufreq/policy0/walt/hispeed_load
 echo 0 > /sys/devices/system/cpu/cpufreq/policy0/walt/pl
@@ -149,7 +149,7 @@ echo 0 > /sys/devices/system/cpu/cpufreq/policy0/walt/pl
 echo "walt" > /sys/devices/system/cpu/cpufreq/policy4/scaling_governor
 echo 0 > /sys/devices/system/cpu/cpufreq/policy4/walt/down_rate_limit_us
 echo 0 > /sys/devices/system/cpu/cpufreq/policy4/walt/up_rate_limit_us
-echo 1190000 > /sys/devices/system/cpu/cpufreq/policy4/walt/hispeed_freq
+echo 1190400 > /sys/devices/system/cpu/cpufreq/policy4/walt/hispeed_freq
 echo 691200 > /sys/devices/system/cpu/cpufreq/policy4/scaling_min_freq
 echo 85 > /sys/devices/system/cpu/cpufreq/policy4/walt/hispeed_load
 echo 0 > /sys/devices/system/cpu/cpufreq/policy4/walt/boost
@@ -158,11 +158,11 @@ echo 0 > /sys/devices/system/cpu/cpufreq/policy4/walt/pl
 echo "80 1900800:95" > /sys/devices/system/cpu/cpufreq/policy4/walt/target_loads
 
 # configure input boost settings
-echo 1110000 0 0 0 0 0 0 0 > /proc/sys/walt/input_boost/input_boost_freq
+echo 1113600 0 0 0 0 0 0 0 > /proc/sys/walt/input_boost/input_boost_freq
 echo 120 > /proc/sys/walt/input_boost/input_boost_ms
 
 # colocation V3 settings
-echo 614400 > /sys/devices/system/cpu/cpufreq/policy0/walt/rtg_boost_freq
+echo 0 > /sys/devices/system/cpu/cpufreq/policy0/walt/rtg_boost_freq
 echo 51 > /proc/sys/walt/sched_min_task_util_for_boost
 echo 1000 > /proc/sys/walt/sched_min_task_util_for_colocation
 echo 20000000 > /proc/sys/walt/sched_task_unfilter_period

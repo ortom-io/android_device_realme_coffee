@@ -34,9 +34,6 @@ import /vendor/etc/init/hw/init.qti.kernel.test.rc
 on early-init
     start vendor.modprobe
 
-    # Mount tracefs in /sys/kernel/tracing as CONFIG_DEBUG_FS might be
-    # disabled and /sys/kernel/debug/tracing might not be available
-    mount tracefs tracefs /sys/kernel/tracing
     chmod 0755 /sys/kernel/tracing
 
     chown root system /dev/kmsg
@@ -66,11 +63,6 @@ on init
     chmod 0664 /dev/cpuset/display/cgroup.procs
 
     # update scheduler tunables
-    write /dev/cpuctl/foreground/cpu.uclamp.sched_boost_no_override 1
-    write /dev/cpuctl/top-app/cpu.uclamp.sched_boost_no_override 1
-    write /dev/cpuctl/background/cpu.uclamp.colocate 0
-    write /dev/cpuctl/foreground/cpu.uclamp.colocate 0
-    write /dev/cpuctl/top-app/cpu.uclamp.colocate 1
     write /dev/cpuctl/top-app/cpu.uclamp.latency_sensitive 1
     write /dev/cpuctl/foreground/cpu.uclamp.latency_sensitive 1
     write /dev/cpuctl/foreground_window/cpu.uclamp.latency_sensitive 1
