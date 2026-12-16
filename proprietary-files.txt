@@ -2452,42 +2452,6 @@ odm/vendor/firmware/alipay.b07
 odm/vendor/firmware/alipay.b08
 odm/vendor/firmware/alipay.mdt
 
-# Perf
-system_ext/etc/perf/wlc_model.tflite
-vendor/bin/hw/vendor.qti.hardware.perf-hal-service
-vendor/etc/init/vendor.qti.hardware.perf-hal-service.rc
-vendor/etc/perf/avcsysnodesconfigs.xml
-vendor/etc/perf/commonresourceconfigs.xml
-vendor/etc/perf/commonsysnodesconfigs.xml
-# vendor/etc/perf/perfboostsconfig.xml
-# vendor/etc/perf/perfconfigstore.xml
-vendor/etc/perf/targetconfig.xml
-vendor/etc/perf/targetresourceconfigs.xml
-vendor/etc/perf/targetsysnodesconfigs.xml
-vendor/etc/perf/testcommonresourceconfigs.xml
-vendor/etc/vintf/manifest/vendor.qti.hardware.perf.xml
-vendor/etc/powerhint.xml
-vendor/lib/libperfconfig.so
-vendor/lib/libperfgluelayer.so
-vendor/lib/libqti-perfd-client.so
-vendor/lib/libqti-util.so
-vendor/lib64/libperfconfig.so
-vendor/lib64/libperfgluelayer.so
-vendor/lib64/libqti-perfd-client.so
-vendor/lib64/libqti-util.so
-
-# Perf IOP
-system_ext/lib/vendor.qti.hardware.iop@2.0.so;MODULE_SUFFIX=_system_ext
-system_ext/lib64/vendor.qti.hardware.iop@2.0.so;MODULE_SUFFIX=_system_ext
-vendor/bin/hw/vendor.qti.hardware.iop@2.0-service
-vendor/etc/init/vendor.qti.hardware.iop@2.0-service.rc
-vendor/lib/libqti-iopd-client.so
-vendor/lib/vendor.qti.hardware.iop@1.0.so
-vendor/lib/vendor.qti.hardware.iop@2.0.so
-vendor/lib64/libqti-iopd-client.so
-vendor/lib64/vendor.qti.hardware.iop@1.0.so
-vendor/lib64/vendor.qti.hardware.iop@2.0.so
-
 # Power
 odm/bin/hw/android.hardware.power.stats-impl.oplus
 odm/bin/hw/vendor.oplus.hardware.charger-V11-service;DISABLE_CHECKELF
@@ -2503,9 +2467,6 @@ odm/lib64/android.hardware.power.stats-V1-ndk_platform.so
 odm/lib64/vendor.oplus.hardware.charger-V11-ndk_platform.so
 odm/lib64/vendor.oplus.hardware.charger@1.0.so
 odm/lib64/vendor.oplus.hardware.handlefactory-V1-ndk_platform.so
-vendor/etc/vintf/manifest/vendor.qti.hardware.power.powermodule.xml
-vendor/lib/vendor.qti.hardware.power.powermodule@1.0.so
-vendor/lib64/vendor.qti.hardware.power.powermodule@1.0.so
 
 # Power configs
 vendor/etc/pwr/GamePowerOptFeature.xml
@@ -2549,7 +2510,6 @@ system_ext/lib64/vendor.qti.qesdhal@1.0.so
 system_ext/lib64/vendor.qti.qesdhal@1.1.so
 system_ext/lib64/vendor.qti.qesdhal@1.2.so
 system_ext/lib64/vendor.qti.qesdhalaidl-V2-ndk.so
-vendor/bin/perf_qesdk_client
 vendor/bin/qesdk-manager
 vendor/bin/sensors-qesdk
 vendor/etc/init/qesdk-manager.rc
@@ -3965,7 +3925,6 @@ vendor/bin/msm_irqbalance
 vendor/bin/pm-proxy
 vendor/bin/pm-service
 vendor/bin/pmic_key_reset
-vendor/bin/poweropt-service
 vendor/bin/ppd
 vendor/bin/qcom-system-daemon
 vendor/bin/qdcmss
@@ -3998,8 +3957,6 @@ vendor/etc/init/init.vendor.sensors.rc
 vendor/etc/init/init.vendor.wlan.rc
 vendor/etc/init/loc-launcher.rc
 vendor/etc/init/modemManager.rc
-vendor/etc/init/poweropt-service.rc
-vendor/etc/init/qapeservice.rc
 vendor/etc/init/qdcmss.rc
 vendor/etc/init/qmipriod.rc
 vendor/etc/init/qms.rc
@@ -4044,7 +4001,6 @@ vendor/etc/seccomp_policy/gnss@2.0-xtra-daemon.policy
 vendor/etc/seccomp_policy/gnss@2.0-xtwifi-client.policy
 vendor/etc/seccomp_policy/gnss@2.0-xtwifi-inet-agent.policy
 vendor/etc/seccomp_policy/modemManager.policy
-vendor/etc/seccomp_policy/qapeservice.policy
 vendor/etc/seccomp_policy/qcrilnr@2.0.policy
 vendor/etc/seccomp_policy/qesdk.policy
 vendor/etc/seccomp_policy/qti-systemd.policy
@@ -4189,7 +4145,6 @@ vendor/lib/libengineplugin.so
 vendor/lib/libesesbprovision.so
 vendor/lib/libfastcrc.so
 vendor/lib/libgame_enhance.so
-vendor/lib/libgamepoweroptfeature.so
 vendor/lib/libgeofencing.so
 vendor/lib/libgnss.so
 vendor/lib/libgnsspps.so
@@ -4239,10 +4194,6 @@ vendor/lib/libnetmgrext_interface_server.so
 vendor/lib/liboemaids_vendor.so
 vendor/lib/libopestriping.so
 vendor/lib/libops.so
-vendor/lib/libperfioctl.so
-vendor/lib/libpowercallback.so
-vendor/lib/libpowercore.so
-vendor/lib/libpsmoptfeature.so
 vendor/lib/libqc2audio_swaudiocodec.so
 vendor/lib/libqc2colorconvertfilter.so
 vendor/lib/libqc2filter.so
@@ -4280,8 +4231,6 @@ vendor/lib/libqrtrclient.so
 vendor/lib/libqseed3.so
 vendor/lib/libqshcamera.so
 vendor/lib/libqtbase.so
-vendor/lib/libqti-iopd.so
-vendor/lib/libqti-perfd.so
 vendor/lib/libqti-utils.so
 vendor/lib/libqtjsonhelper.so
 vendor/lib/libqtnodes.so
@@ -4314,9 +4263,7 @@ vendor/lib/libsysmon_cdsp_skel.so
 vendor/lib/libtfestriping.so
 vendor/lib/libtzdrmgenprov.so
 vendor/lib/libubifocus.so
-vendor/lib/libvendorscenariopoweroptfeature.so
 vendor/lib/libvideoml.so
-vendor/lib/libvideooptfeature.so
 vendor/lib/libvideotxr.so
 vendor/lib/libvideoutils.so
 vendor/lib/libvndfwk_detect_jni.qti_vendor.so
@@ -4355,13 +4302,10 @@ vendor/lib64/libPanelChaplin.so
 vendor/lib64/libQTEEConnector_listener.so
 vendor/lib64/libQcelp13SwCodec.so
 vendor/lib64/libTrustedInputUtils.so
-vendor/lib64/libadaptlaunch.so
 vendor/lib64/libadm.so
 vendor/lib64/libadreno_app_profiles.so
 vendor/lib64/libaidenoiser.so
 vendor/lib64/libaidenoiserv2.so
-vendor/lib64/libapengine.so
-vendor/lib64/libappclassifier.so
 vendor/lib64/libbacklight-calib.so
 vendor/lib64/libbase64.so
 vendor/lib64/libbatching.so
@@ -4391,7 +4335,6 @@ vendor/lib64/libengineplugin.so
 vendor/lib64/libesesbprovision.so
 vendor/lib64/libfastcrc.so
 vendor/lib64/libgame_enhance.so
-vendor/lib64/libgamepoweroptfeature.so
 vendor/lib64/libgarden.so
 vendor/lib64/libgarden_haltests_e2e.so
 vendor/lib64/libgeofencing.so
@@ -4415,12 +4358,9 @@ vendor/lib64/libjpege.so
 vendor/lib64/libkcl.so
 vendor/lib64/libkernelmanager.so
 vendor/lib64/libkeymasterprovision.so
-vendor/lib64/liblearningmodule.so
-vendor/lib64/liblightninglaunches.so
 vendor/lib64/libllvm-qcom.so
 vendor/lib64/libllvm-qgl.so
 vendor/lib64/liblmthermallistner.so
-vendor/lib64/liblmutils-ns.so
 vendor/lib64/libloadalgo_stub.so
 vendor/lib64/libloc_api_wds.so
 vendor/lib64/libloc_eng_hub.so
@@ -4433,10 +4373,7 @@ vendor/lib64/liblqe.so
 vendor/lib64/libmasc.so
 vendor/lib64/libmctfengine_stub.so
 vendor/lib64/libmdsprpc.so
-vendor/lib64/libmemperfd.so
 vendor/lib64/libmemutils.so
-vendor/lib64/libmeters-ns.so
-vendor/lib64/libmeters.so
 vendor/lib64/libmfGhostDetection.so
 vendor/lib64/libmfec.so
 vendor/lib64/libmidasserviceintf.so
@@ -4451,13 +4388,6 @@ vendor/lib64/libnetmgrext_interface_server.so
 vendor/lib64/liboemaids_vendor.so
 vendor/lib64/libopestriping.so
 vendor/lib64/libops.so
-vendor/lib64/libperfioctl.so
-vendor/lib64/libpowercallback.so
-vendor/lib64/libpowercore.so
-vendor/lib64/libprekill.so
-vendor/lib64/libprocomp.so
-vendor/lib64/libpsmoptfeature.so
-vendor/lib64/libqapesdk.so
 vendor/lib64/libqc2audio_hwaudiocodec.so
 vendor/lib64/libqc2audio_swaudiocodec.so
 vendor/lib64/libqc2colorconvertfilter.so
@@ -4503,8 +4433,6 @@ vendor/lib64/libqseed3.so
 vendor/lib64/libqsh_wifi_test.so
 vendor/lib64/libqshcamera.so
 vendor/lib64/libqtbase.so
-vendor/lib64/libqti-iopd.so
-vendor/lib64/libqti-perfd.so
 vendor/lib64/libqti-utils.so
 vendor/lib64/libqtigefar.so
 vendor/lib64/libqtjsonhelper.so
@@ -4512,7 +4440,6 @@ vendor/lib64/libqtnodes.so
 vendor/lib64/libqtr_sdk.so;DISABLE_CHECKELF
 vendor/lib64/libqwes.so
 vendor/lib64/librcmask.so
-vendor/lib64/libreffeature.so
 vendor/lib64/libril-qc-ltedirectdisc.so
 vendor/lib64/libril-qc-radioconfig.so
 vendor/lib64/librpmb.so
@@ -4521,7 +4448,6 @@ vendor/lib64/libsdsprpc.so
 vendor/lib64/libsecureui_svcsock.so
 vendor/lib64/libsfeShiftExtrapolation.so
 vendor/lib64/libshsusr_verinfo.so
-vendor/lib64/libsilkyscrolls.so
 vendor/lib64/libskewknob.so
 vendor/lib64/libslimclient.so
 vendor/lib64/libsmemlog.so
@@ -4533,7 +4459,6 @@ vendor/lib64/libsoc_helper_jni.so
 vendor/lib64/libspcom.so
 vendor/lib64/libssc_default_listener.so
 vendor/lib64/libssd.so
-vendor/lib64/libstandbyfeature.so
 vendor/lib64/libstreamparser.so
 vendor/lib64/libsubsystem_control.so
 vendor/lib64/libswregistrationalgo.so
@@ -4542,9 +4467,7 @@ vendor/lib64/libsysmon_cdsp_skel.so
 vendor/lib64/libtfestriping.so
 vendor/lib64/libtzdrmgenprov.so
 vendor/lib64/libubifocus.so
-vendor/lib64/libvendorscenariopoweroptfeature.so
 vendor/lib64/libvideoml.so
-vendor/lib64/libvideooptfeature.so
 vendor/lib64/libvideotxr.so
 vendor/lib64/libvideoutils.so
 vendor/lib64/libvndfwk_detect_jni.qti_vendor.so
