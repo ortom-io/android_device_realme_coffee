@@ -93,10 +93,7 @@ blob_fixups: blob_fixups_user_type = {
         .add_needed('libshims_aidl_fingerprint_v1.oplus.so'),
     'odm/bin/hw/vendor.oplus.hardware.charger-V11-service': blob_fixup()
         .add_needed('libbase_shim.so'),
-    (
-        'vendor/lib/libmidasserviceintf_aidl.so',
-        'vendor/lib64/libmidasserviceintf_aidl.so',
-    ): blob_fixup()
+    'vendor/lib64/libmidasserviceintf_aidl.so': blob_fixup()
         .replace_needed('android.frameworks.stats-V1-ndk_platform.so', 'android.frameworks.stats-V1-ndk.so'),
     'odm/bin/hw/vendor-oplus-hardware-touch-V2-service': blob_fixup()
         .replace_needed('vendor.oplus.hardware.touch-V2-ndk_platform.so', 'vendor.oplus.hardware.touch-V2-ndk.so'),
@@ -105,21 +102,16 @@ blob_fixups: blob_fixups_user_type = {
     (
         'odm/lib/libGaiaClient_vnd.so',
         'odm/lib64/libGaiaClient_vnd.so',
-        'vendor/lib/libolc_vnd.so',
         'vendor/lib64/libolc_vnd.so',
     ): blob_fixup()
         .replace_needed('vendor.oplus.hardware.olc2-V2-ndk_platform.so', 'vendor.oplus.hardware.olc2-V2-ndk.so'),
     (
-        'odm/lib/libdmtp.so',
         'odm/lib/libdmtpclient.so',
         'odm/lib64/libdmtp.so',
         'odm/lib64/libdmtpclient.so',
     ): blob_fixup()
         .replace_needed('vendor.oplus.hardware.communicationcenter-V2-ndk_platform.so', 'vendor.oplus.hardware.communicationcenter-V2-ndk.so'),
-    (
-        'odm/lib/libuahcore.so',
-        'odm/lib64/libuahcore.so',
-    ): blob_fixup()
+    'odm/lib64/libuahcore.so': blob_fixup()
         .replace_needed('vendor.oplus.hardware.urcc-V1-ndk_platform.so', 'vendor.oplus.hardware.urcc-V1-ndk.so'),
     'odm/lib64/liburcccore.so': blob_fixup()
         .replace_needed('android.frameworks.stats-V1-ndk_platform.so', 'android.frameworks.stats-V1-ndk.so')
@@ -142,23 +134,10 @@ blob_fixups: blob_fixups_user_type = {
         .replace_needed('vendor.oplus.hardware.appradioaidl-V1-ndk_platform.so', 'vendor.oplus.hardware.appradioaidl-V1-ndk.so')
         .replace_needed('vendor.oplus.hardware.communicationcenter-V2-ndk_platform.so', 'vendor.oplus.hardware.communicationcenter-V2-ndk.so')
         .replace_needed('vendor.oplus.hardware.ims-V1-ndk_platform.so', 'vendor.oplus.hardware.ims-V1-ndk.so'),
-    (
-        'odm/lib/libAlgoProcess.so',
-        'odm/lib64/libAlgoProcess.so',
-    ): blob_fixup()
+    'odm/lib64/libAlgoProcess.so': blob_fixup()
         .replace_needed('android.hardware.graphics.common-V2-ndk_platform.so', 'android.hardware.graphics.common-V2-ndk.so'),
     (
         'vendor/bin/hw/vendor.qti.camera.provider@2.7-service_64',
-        'vendor/lib/camx.device@3.4-ext-impl.so',
-        'vendor/lib/camx.device@3.5-ext-impl.so',
-        'vendor/lib/camx.device@3.6-ext-impl.so',
-        'vendor/lib/camx.provider@2.4-external.so',
-        'vendor/lib/camx.provider@2.4-impl.so',
-        'vendor/lib/camx.provider@2.4-legacy.so',
-        'vendor/lib/camx.provider@2.5-external.so',
-        'vendor/lib/camx.provider@2.5-legacy.so',
-        'vendor/lib/camx.provider@2.6-legacy.so',
-        'vendor/lib/camx.provider@2.7-legacy.so',
         'vendor/lib/libdpps.so',
         'vendor/lib/libsnapdragoncolor-manager.so',
         'vendor/lib64/camx.device@3.4-ext-impl.so',
@@ -212,7 +191,6 @@ blob_fixups: blob_fixups_user_type = {
     ): blob_fixup()
         .replace_needed('android.hardware.common-V2-ndk_platform.so', 'android.hardware.common-V2-ndk.so'),
     (
-        'odm/lib/libCOppLceTonemapAPI.so',
         'odm/lib64/libCOppLceTonemapAPI.so',
         'odm/lib64/libColorMark.so',
         'odm/lib64/libSuperRaw.so',
@@ -222,9 +200,7 @@ blob_fixups: blob_fixups_user_type = {
     ): blob_fixup()
         .replace_needed('libstdc++.so', 'libstdc++_vendor.so'),
     (
-        'odm/lib/libVDBlurless.so',
         'odm/lib/libVDSuperPhotoAPI.so',
-        'odm/lib/libancbase_rt_fusion.so',
         'odm/lib64/aiframe/libaiboost_qnn_external_delegate.so',
         'odm/lib64/libImageWarpMask.so',
         'odm/lib64/libOPLUS_SCPortrait.so',
@@ -239,12 +215,6 @@ blob_fixups: blob_fixups_user_type = {
         'odm/lib64/libportrait_repair_symbols_ppl3_ocl.so',
     ): blob_fixup()
         .fix_soname(),
-    'odm/lib/libVDBlurlessAPI_v2.so': blob_fixup()
-        .clear_symbol_version('remote_handle_close')
-        .clear_symbol_version('remote_handle_invoke')
-        .clear_symbol_version('remote_handle_open')
-        .clear_symbol_version('remote_register_buf')
-        .clear_symbol_version('remote_register_buf_attr'),
     (
         'vendor/etc/qcril_database/upgrade/config/10.0_config.sql',
         'vendor/etc/qcril_database/upgrade/config/11.0_config.sql',
