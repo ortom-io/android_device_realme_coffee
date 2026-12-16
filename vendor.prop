@@ -230,7 +230,6 @@ persist.sys.dalvik.vm.lib.2=libart.so
 persist.sys.fflag.override.settings_bluetooth_hearing_aid=true
 persist.sys.fuse.passthrough.enable=true
 persist.vendor.oplus.widevine.licenses=1
-persist.vendor.qcomsysd.enabled=1
 persist.vendor.rcs.singlereg.feature=1
 ro.af.client_heap_size_kbyte=7168
 ro.camera.enableCamera1MaxZsl=1

@@ -3907,7 +3907,6 @@ vendor/app/CACertService/CACertService.apk
 vendor/bin/hw/vendor.qti.psiclient@1.0-service
 vendor/bin/ccid_daemon_nr
 vendor/bin/cnss_diag
-vendor/bin/diag-router
 vendor/bin/e_loop
 vendor/bin/edgnss-daemon
 vendor/bin/embmsslServer
@@ -3926,7 +3925,6 @@ vendor/bin/pm-proxy
 vendor/bin/pm-service
 vendor/bin/pmic_key_reset
 vendor/bin/ppd
-vendor/bin/qcom-system-daemon
 vendor/bin/qdcmss
 vendor/bin/qdss_qmi_helper
 vendor/bin/qmipriod
@@ -3963,7 +3961,6 @@ vendor/etc/init/qms.rc
 vendor/etc/init/shsusrd.rc
 vendor/etc/init/trusteduilistener.rc
 vendor/etc/init/vendor.dpmd.rc
-vendor/etc/init/vendor.qti.diag.rc
 vendor/etc/init/vendor.qti.psiclient@1.0-service.rc
 vendor/etc/init/vendor.sensors.qesdk.rc
 vendor/etc/init/vendor.sensors.qti.rc
@@ -4008,7 +4005,6 @@ vendor/etc/seccomp_policy/sensors-qesdk.policy
 vendor/etc/ssg/ta_config.json
 vendor/etc/ssg/tz_whitelist.json
 vendor/etc/vintf/manifest/c2_manifest_vendor_audio.xml
-vendor/etc/vintf/manifest/vendor.qti.diag.hal.service.xml
 # vendor/etc/vintf/manifest_parrot.xml
 # vendor/etc/vintf/manifest_ravelin.xml
 vendor/etc/Oplus_QC_LTM_Dev_2020_10_30.pfm
