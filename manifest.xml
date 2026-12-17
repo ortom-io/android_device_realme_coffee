@@ -2,7 +2,7 @@
     Input:
         manifest_parrot.xml
 -->
-<manifest version="4.0" type="device" target-level="6">
+<manifest version="4.0" type="device" target-level="7">
     <hal format="hidl">
         <name>android.hardware.audio</name>
         <transport>hwbinder</transport>
@@ -533,5 +533,4 @@
         <fqname>ISubsysRadio/slot1</fqname>
         <fqname>ISubsysRadio/slot2</fqname>
     </hal>
-    <kernel target-level="6"/>
 </manifest>
