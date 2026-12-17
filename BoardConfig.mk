@@ -201,8 +201,8 @@ AUDIO_FEATURE_ENABLED_INSTANCE_ID := true
 AUDIO_FEATURE_ENABLED_PAL_HIDL := true
 AUDIO_FEATURE_ENABLED_SVA_MULTI_STAGE := true
 BOARD_SUPPORTS_SOUND_TRIGGER := true
-$(call soong_config_set,qtiaudio,legacy_headers_namespace,hardware/qcom-caf/sm8450/audio)
-$(call soong_config_set,qtiaudio,legacy_libarpal_namespace,hardware/qcom-caf/sm8450/audio)
+$(call soong_config_set,qtiaudio,legacy_headers_namespace,hardware/qcom-caf/sm8450)
+$(call soong_config_set,qtiaudio,legacy_libarpal_namespace,hardware/qcom-caf/sm8450)
 
 # SurfaceFlinger
 $(call soong_config_set,surfaceflinger,udfps_lib,//hardware/oplus:libudfps_extension.oplus)

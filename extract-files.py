@@ -24,7 +24,6 @@ namespace_imports = [
     'device/realme/coffee',
     'hardware/oplus',
     'hardware/qcom-caf/sm8450',
-    'hardware/qcom-caf/sm8450/audio',
     'hardware/qcom-caf/sm8450/data-ipa-cfg-mgr',
     'hardware/qcom-caf/wlan',
     'hardware/qcom-caf/wlan/qcwcn',

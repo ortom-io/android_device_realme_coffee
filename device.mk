@@ -306,7 +306,6 @@ PRODUCT_SOONG_NAMESPACES += \
     hardware/lineage/interfaces/power-libperfmgr \
     hardware/oplus \
     hardware/qcom-caf/common \
-    hardware/qcom-caf/sm8450/audio \
     vendor/qcom/opensource/audio-hal/st-hal-ar-legacy \
     vendor/qcom/opensource/usb/etc
 
