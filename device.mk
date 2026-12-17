@@ -278,6 +278,7 @@ PRODUCT_PACKAGES += \
 # Compatibility shims
 PRODUCT_PACKAGES += \
     libbase_shim \
+    libgui_shim \
     libhidlbase_shim \
     libtinyxml2-v34
 
