@@ -1,6 +1,6 @@
 # Android device tree for realme 12 Pro+ 5G (`coffee` / `RMX3840`)
 
-LineageOS 23.2 (Android 16) device configuration for **realme 12 Pro+ 5G** (`coffee`, Snapdragon 7s Gen 2 / `sm7435` / `parrot`).
+LineageOS 24.0 (Android 17) device configuration for **realme 12 Pro+ 5G** (`coffee`, Snapdragon 7s Gen 2 / `sm7435` / `parrot`).
 
 ## Device Specifications
 
@@ -15,11 +15,11 @@ LineageOS 23.2 (Android 16) device configuration for **realme 12 Pro+ 5G** (`cof
 
 ## Building
 
-### 1. Initialize LineageOS 23.2 and add the local manifest
+### 1. Initialize LineageOS 24.0 and add the local manifest
 
 ```bash
-repo init -u https://github.com/LineageOS/android.git -b lineage-23.2 --git-lfs
-git clone https://github.com/ortom-io/local_manifests -b lineage-23.2 .repo/local_manifests
+repo init -u https://github.com/LineageOS/android.git -b lineage-24.0 --git-lfs
+git clone https://github.com/ortom-io/local_manifests -b lineage-24.0 .repo/local_manifests
 repo sync -c --no-clone-bundle --no-tags -j$(nproc --all)
 ```
 
@@ -42,7 +42,8 @@ mka bacon
 
 ## Branches
 
-- `lineage-23.2` — Main LineageOS 23.2 bring-up branch (inline OSS kernel, CAF HALs, SELinux enforcing)
+- `lineage-24.0` — Main LineageOS 24.0 (Android 17) branch (inline OSS kernel, CAF HALs, SELinux enforcing)
+- `lineage-23.2` — Previous LineageOS 23.2 (Android 16) branch
 - `kernel-bringup` — Inline OSS kernel and CAF migration history
 - Historical bring-up branches (`master`, `rollback-working`, `stable-pre-fingerprint`, `wip-fingerprint`, `fix-modem-sensors`, `wip-latest`) are preserved for reference.
 
