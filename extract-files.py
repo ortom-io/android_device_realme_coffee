@@ -224,6 +224,11 @@ blob_fixups: blob_fixups_user_type = {
         ),
     'vendor/etc/qcril_database/qcrilNr.db': blob_fixup()
         .call(blob_fixup_qcril_db, need_tmp_dir=False),
+    (
+        'system_ext/lib/libwfdcommonutils.so',
+        'system_ext/lib64/libwfdcommonutils.so',
+    ): blob_fixup()
+        .remove_needed('libheif.so'),
 }
 
 lib_fixups: lib_fixups_user_type = {
