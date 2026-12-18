@@ -1,4 +1,4 @@
-# Android device tree for realme 12 Pro+ 5G (`coffee` / `RMX3840`)
+# Android device tree for realme 12 Pro+ 5G (`coffee`)
 
 LineageOS 24.0 (Android 17) device configuration for **realme 12 Pro+ 5G** (`coffee`, Snapdragon 7s Gen 2 / `sm7435` / `parrot`).
 
