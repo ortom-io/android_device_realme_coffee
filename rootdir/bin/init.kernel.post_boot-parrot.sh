@@ -122,7 +122,7 @@ echo 65 > /proc/sys/walt/sched_downmigrate
 echo 71 > /proc/sys/walt/sched_upmigrate
 echo 85 > /proc/sys/walt/sched_group_downmigrate
 echo 100 > /proc/sys/walt/sched_group_upmigrate
-echo 2 > /proc/sys/walt/sched_window_stats_policy
+echo 3 > /proc/sys/walt/sched_window_stats_policy
 echo 1 > /proc/sys/walt/sched_walt_rotate_big_tasks
 echo 0 > /proc/sys/walt/sched_coloc_busy_hysteresis_enable_cpus
 # Align per-CPU util busy hysteresis with 120Hz frame period (8.33ms + margin)
